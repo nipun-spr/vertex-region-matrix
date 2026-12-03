@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T16:29:39.309Z",
+  "generatedAt": "2026-12-03T04:31:54.880Z",
   "provenance": {
-    "regionsUpdated": "2026-11-30",
+    "regionsUpdated": "2026-12-03",
     "regionsSource": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/",
-    "fetchedAt": "2026-11-30T16:28:12.152Z"
+    "fetchedAt": "2026-12-03T04:30:38.056Z"
   },
   "counts": {
     "exposed": 31,
@@ -1052,13 +1052,13 @@
       "error": "HTTP 404"
     },
     {
-      "model": "text-multilingual-embedding-002",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/text-multilingual-embedding-002",
+      "model": "text-embedding-005",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/text-embedding-005",
       "error": "HTTP 404"
     },
     {
-      "model": "text-embedding-005",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/text-embedding-005",
+      "model": "text-multilingual-embedding-002",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/text-multilingual-embedding-002",
       "error": "HTTP 404"
     }
   ]
