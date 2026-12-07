@@ -1,7 +1,19 @@
 {
-  "fetchedAt": "2026-12-04T13:58:47.413Z",
+  "fetchedAt": "2026-12-07T16:37:38.231Z",
   "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/",
   "models": {
+    "gemini-3.7-flash": {
+      "regions": [
+        "eu",
+        "global",
+        "us"
+      ],
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-7-flash",
+      "confidence": "high",
+      "readFrom": "page",
+      "status": "known",
+      "deprecationNote": "7 Flash will be retired on January 28, 2027."
+    },
     "gemini-3.5-flash": {
       "regions": [
         "asia-northeast1",
@@ -21,6 +33,18 @@
       "status": "known",
       "deprecationNote": "† Listed retirement dates refer to retirement of support in Gemini Enterprise Agent Platform."
     },
+    "gemini-3.6-flash": {
+      "regions": [
+        "eu",
+        "global",
+        "us"
+      ],
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-6-flash",
+      "confidence": "high",
+      "readFrom": "page",
+      "status": "known",
+      "deprecationNote": "Existing active projects retain access until permanent shutdown on January 28, 2027."
+    },
     "gemini-3.5-flash-lite": {
       "regions": [
         "asia-south1",
@@ -34,18 +58,6 @@
       "status": "known",
       "deprecationNote": "† Listed retirement dates refer to retirement of support in Gemini Enterprise Agent Platform."
     },
-    "gemini-3.7-flash": {
-      "regions": [
-        "eu",
-        "global",
-        "us"
-      ],
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-7-flash",
-      "confidence": "high",
-      "readFrom": "page",
-      "status": "known",
-      "deprecationNote": "7 Flash will be retired on January 28, 2027."
-    },
     "gemini-3.1-flash-lite-image": {
       "regions": [
         "global"
@@ -55,18 +67,6 @@
       "readFrom": "page",
       "status": "known",
       "deprecationNote": "† Listed retirement dates refer to retirement of support in Gemini Enterprise Agent Platform."
-    },
-    "gemini-3.6-flash": {
-      "regions": [
-        "eu",
-        "global",
-        "us"
-      ],
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-6-flash",
-      "confidence": "high",
-      "readFrom": "page",
-      "status": "known",
-      "deprecationNote": "Existing active projects retain access until permanent shutdown on January 28, 2027."
     },
     "gemini-3.1-flash-image": {
       "regions": [
@@ -128,30 +128,6 @@
       "status": "known",
       "deprecationNote": "Important: This model is being retired on October 20th, 2026."
     },
-    "gemini-2.5-flash-lite": {
-      "regions": [
-        "europe-central2",
-        "europe-north1",
-        "europe-southwest1",
-        "europe-west1",
-        "europe-west4",
-        "europe-west8",
-        "europe-west9",
-        "global",
-        "us-central1",
-        "us-east1",
-        "us-east4",
-        "us-east5",
-        "us-south1",
-        "us-west1",
-        "us-west4"
-      ],
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash-lite",
-      "confidence": "high",
-      "readFrom": "page",
-      "status": "known",
-      "deprecationNote": "Important: This model is being retired on October 20th, 2026."
-    },
     "gemini-2.5-flash": {
       "regions": [
         "asia-northeast1",
@@ -180,6 +156,30 @@
         "us-west4"
       ],
       "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash",
+      "confidence": "high",
+      "readFrom": "page",
+      "status": "known",
+      "deprecationNote": "Important: This model is being retired on October 20th, 2026."
+    },
+    "gemini-2.5-flash-lite": {
+      "regions": [
+        "europe-central2",
+        "europe-north1",
+        "europe-southwest1",
+        "europe-west1",
+        "europe-west4",
+        "europe-west8",
+        "europe-west9",
+        "global",
+        "us-central1",
+        "us-east1",
+        "us-east4",
+        "us-east5",
+        "us-south1",
+        "us-west1",
+        "us-west4"
+      ],
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash-lite",
       "confidence": "high",
       "readFrom": "page",
       "status": "known",
@@ -278,15 +278,6 @@
       "readFrom": "whole page (section had none)",
       "status": "known"
     },
-    "veo-3.1-fast-generate-001": {
-      "regions": [
-        "us-central1"
-      ],
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate#3.1-fast-generate-001",
-      "confidence": "low",
-      "readFrom": "whole page (section had none)",
-      "status": "known"
-    },
     "veo-3.1-lite-generate-001": {
       "regions": [
         "us-central1"
@@ -297,15 +288,13 @@
       "status": "known",
       "deprecationNote": "† Listed retirement dates refer to retirement of support in Gemini Enterprise Agent Platform."
     },
-    "gemini-3.8-flash-lite-tts": {
+    "veo-3.1-fast-generate-001": {
       "regions": [
-        "eu",
-        "global",
-        "us"
+        "us-central1"
       ],
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-8-flash-lite-tts",
-      "confidence": "high",
-      "readFrom": "page",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate#3.1-fast-generate-001",
+      "confidence": "low",
+      "readFrom": "whole page (section had none)",
       "status": "known"
     },
     "gemini-3.8-flash-tts": {
@@ -332,19 +321,27 @@
       "status": "known",
       "deprecationNote": "† Listed retirement dates refer to retirement of support in Gemini Enterprise Agent Platform."
     },
-    "gemini-4-argon": {
+    "gemini-3.8-flash-lite-tts": {
       "regions": [
-        "asia-southeast1",
         "eu",
-        "europe-west2",
         "global",
         "us"
       ],
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-argon",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-8-flash-lite-tts",
       "confidence": "high",
       "readFrom": "page",
-      "status": "known",
-      "deprecationNote": "† Listed retirement dates refer to retirement of support in Gemini Enterprise Agent Platform."
+      "status": "known"
+    },
+    "gemini-3.5-transcribe-live": {
+      "regions": [
+        "eu",
+        "global",
+        "us"
+      ],
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-5-transcribe",
+      "confidence": "high",
+      "readFrom": "page",
+      "status": "known"
     },
     "gemini-4-hydrogen": {
       "regions": [
@@ -396,16 +393,19 @@
         ]
       }
     },
-    "gemini-3.5-transcribe-live": {
+    "gemini-4-argon": {
       "regions": [
+        "asia-southeast1",
         "eu",
+        "europe-west2",
         "global",
         "us"
       ],
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-5-transcribe",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-argon",
       "confidence": "high",
       "readFrom": "page",
-      "status": "known"
+      "status": "known",
+      "deprecationNote": "† Listed retirement dates refer to retirement of support in Gemini Enterprise Agent Platform."
     },
     "gemini-4-neon": {
       "regions": [
@@ -459,13 +459,6 @@
       "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-5-live-translate",
       "status": "new"
     },
-    "gemini-3-flash-preview": {
-      "regions": [
-        "global"
-      ],
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-flash",
-      "status": "new"
-    },
     "gemini-3.1-pro-preview-customtools": {
       "regions": [
         "global"
@@ -473,13 +466,19 @@
       "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-pro",
       "status": "new"
     },
-    "gemini-omni-1.2-flash": {
+    "gemini-3-flash-preview": {
       "regions": [
         "global"
       ],
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/omni-1-2-flash",
-      "status": "new",
-      "deprecationNote": "† Listed retirement dates refer to retirement of support in Gemini Enterprise Agent Platform."
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-flash",
+      "status": "new"
+    },
+    "gemini-nano-banana-2.1": {
+      "regions": [
+        "global"
+      ],
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/nano-banana-2-1",
+      "status": "new"
     },
     "gemini-omni-1.1-flash-preview": {
       "regions": [
@@ -489,12 +488,13 @@
       "status": "new",
       "deprecationNote": "Deprecated: Gemini Omni 1."
     },
-    "gemini-nano-banana-2.1": {
+    "gemini-omni-1.2-flash": {
       "regions": [
         "global"
       ],
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/nano-banana-2-1",
-      "status": "new"
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/omni-1-2-flash",
+      "status": "new",
+      "deprecationNote": "† Listed retirement dates refer to retirement of support in Gemini Enterprise Agent Platform."
     },
     "gemini-robotics-er-2-preview": {
       "regions": [
@@ -530,13 +530,13 @@
   },
   "failures": [
     {
-      "model": "text-embedding-005",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/text-embedding-005",
+      "model": "gemini-embedding-001",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/embedding",
       "error": "HTTP 404"
     },
     {
-      "model": "gemini-embedding-001",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/embedding",
+      "model": "text-embedding-005",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/text-embedding-005",
       "error": "HTTP 404"
     },
     {
@@ -548,11 +548,11 @@
   "discovered": [
     "gemini-live-2.5-flash-native-audio",
     "gemini-3.5-live-translate-preview",
-    "gemini-3-flash-preview",
     "gemini-3.1-pro-preview-customtools",
-    "gemini-omni-1.2-flash",
-    "gemini-omni-1.1-flash-preview",
+    "gemini-3-flash-preview",
     "gemini-nano-banana-2.1",
+    "gemini-omni-1.1-flash-preview",
+    "gemini-omni-1.2-flash",
     "gemini-robotics-er-2-preview",
     "virtual-try-on-001"
   ]
