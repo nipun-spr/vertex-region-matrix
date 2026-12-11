@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T18:40:40.026Z",
+  "generatedAt": "2026-12-11T21:39:10.580Z",
   "provenance": {
-    "regionsUpdated": "2026-12-09",
+    "regionsUpdated": "2026-12-11",
     "regionsSource": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/",
-    "fetchedAt": "2026-12-09T18:39:47.033Z"
+    "fetchedAt": "2026-12-11T21:38:51.176Z"
   },
   "counts": {
-    "exposed": 28,
+    "exposed": 27,
     "excludedPreview": 0,
-    "statusNew": 2,
+    "statusNew": 1,
     "failures": 3
   },
   "models": [
@@ -781,46 +781,7 @@
       ],
       "status": "known",
       "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate#3.1-lite-generate-001",
-      "deprecationNote": "† Listed retirement dates refer to retirement of support in Gemini platform."
-    },
-    {
-      "id": "virtual-try-on-001",
-      "name": "Virtual Try On 001",
-      "modelType": "VIDEO_GENERATION",
-      "capabilities": [
-        {
-          "inputModalities": [
-            "TEXT",
-            "IMAGE"
-          ],
-          "outputModalities": [
-            "VIDEO"
-          ]
-        }
-      ],
-      "capabilitySource": "derived",
-      "regions": [
-        "asia-northeast1",
-        "asia-southeast1",
-        "europe-north1",
-        "europe-southwest1",
-        "europe-west1",
-        "europe-west4",
-        "europe-west8",
-        "europe-west9",
-        "me-central1",
-        "northamerica-northeast1",
-        "us-central1",
-        "us-east1",
-        "us-east4",
-        "us-east5",
-        "us-south1",
-        "us-west1",
-        "us-west4"
-      ],
-      "status": "new",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/vto/virtual-try-on-001",
-      "deprecationNote": "† Listed retirement dates refer to retirement of support in Gemini platform."
+      "deprecationNote": "† Listed retirement dates refer to retirement of support in the Gemini platform."
     }
   ],
   "excluded": [],
@@ -831,13 +792,13 @@
       "error": "HTTP 404"
     },
     {
-      "model": "text-embedding-005",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/text-embedding-005",
+      "model": "text-multilingual-embedding-002",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/text-multilingual-embedding-002",
       "error": "HTTP 404"
     },
     {
-      "model": "text-multilingual-embedding-002",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/text-multilingual-embedding-002",
+      "model": "text-embedding-005",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/text-embedding-005",
       "error": "HTTP 404"
     }
   ]
