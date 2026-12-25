@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T11:57:53.742Z",
+  "generatedAt": "2026-12-25T11:54:05.683Z",
   "provenance": {
-    "regionsUpdated": "2026-12-23",
+    "regionsUpdated": "2026-12-25",
     "regionsSource": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/",
-    "fetchedAt": "2026-12-23T11:57:38.779Z"
+    "fetchedAt": "2026-12-25T11:53:51.212Z"
   },
   "counts": {
     "exposed": 27,
